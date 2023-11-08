@@ -1,5 +1,5 @@
-[Инструкция по установке программного комплекса Metrix](https://github.com/TotalApi/Installations) 
-==================================================================================================
+[Инструкция по установке программного комплекса Metrix](https://github.com/TotalApi/Installations/blob/main/README.md) 
+=======================================================================================================================
 
 
 
@@ -7,9 +7,9 @@
 ----------------
 
 1. База данных хранения телематических данных [Apache Cassandra](https://cassandra.apache.org/)
-   - [Инструкция по установке на Ubuntu](Cassandra/Cassandra.md)
+   - [Инструкция по установке на Ubuntu](https://github.com/TotalApi/Installations/blob/main/Cassandra/Cassandra.md)
 
-2. На операционной системе Windows установить необходимые инструменты, указанные [на этой странице](Redist/Readme.md).
+2. На операционной системе Windows установить необходимые инструменты, указанные [на этой странице](https://github.com/TotalApi/Installations/blob/main/Redist/Readme.md).
 
 3. Сервис работы с телематическими данными **TotalApi**
    - Распаковать содержимое [архива](https://github.com/TotalApi/Installations/raw/main/Redist/totalapi-latest.zip) в любую папку;
