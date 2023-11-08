@@ -13,7 +13,7 @@
 
 3. Сервис работы с телематическими данными **TotalApi**
    - Распаковать содержимое [архива](https://github.com/TotalApi/Installations/raw/main/Redist/totalapi-latest.zip) в любую папку;
-   - Скопировать образцы [конфигурационных файлов](https://github.com/TotalApi/Installations/raw/main/Configs/Default/TotalApi) в папку **TotalApi**;
+   - Скопировать образцы [конфигурационных файлов](https://github.com/TotalApi/Installations/blob/main/Configs/Default/TotalApi/README.md) в папку **TotalApi**;
    - Настроить сервис в [конфигурационном файле](https://github.com/TotalApi/Installations/blob/main/Configs/TotalApi_Config.md);
    - Настроить [модули приёма координат](https://github.com/TotalApi/Installations/blob/main/Configs/TotalApi_DevicePlugins.md);
    - Установить сервис как службу Windows, выполнив команду в командной строке `TotalApi.Server.Host.exe /i`  с правами администратора.
